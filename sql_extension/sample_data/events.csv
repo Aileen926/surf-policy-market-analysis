@@ -1,0 +1,6 @@
+event_type_raw,event_name_raw,event_date_raw
+Demo meeting,Synthetic closed-date event,20260119
+Demo meeting,Synthetic report A,20260120
+Demo meeting,Synthetic report B; duplicate candidate,20260120
+Demo meeting,Synthetic weekend event,20260124
+Demo meeting,Synthetic weekday event,20260205

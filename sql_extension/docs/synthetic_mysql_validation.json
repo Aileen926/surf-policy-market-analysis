@@ -1,0 +1,17 @@
+{
+  "dataset": "SYNTHETIC; not historical market data",
+  "status": "PASS",
+  "expected_rows": 75,
+  "actual_rows": 75,
+  "checks": {
+    "row_count_matches": true,
+    "source_offset_keys_unique": true,
+    "source_offset_key_set_matches": true,
+    "event_offset_keys_unique": true,
+    "event_ids_match_source_records": true,
+    "return_ids_match_source_records": true,
+    "all_compared_fields_match": true
+  },
+  "mismatch_count": 0,
+  "mismatches_by_field": {}
+}

@@ -1,0 +1,4 @@
+# Versions used by the local validated workflow (Python 3.13).
+et_xmlfile==2.0.0
+mysql-connector-python==9.7.0
+openpyxl==3.1.5

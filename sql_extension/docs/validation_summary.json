@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "validated_at_utc": "2026-11-16T22:21:40.178879+00:00",
+  "mysql_version": "8.0.46",
+  "actual_window_rows": 2355,
+  "return_tolerance": "1E-12",
+  "checks": {
+    "row_count_matches": true,
+    "source_offset_keys_unique": true,
+    "source_offset_key_set_matches": true,
+    "event_offset_keys_unique": true,
+    "event_ids_match_source_records": true,
+    "return_ids_match_source_records": true,
+    "all_compared_fields_match": true
+  },
+  "mismatch_count": 0,
+  "mismatches_by_field": {},
+  "limitations": [
+    "Trading calendar is derived from source index data; no independent exchange-calendar verification.",
+    "157 refers to source records in the inspected dataset; duplicate candidates are retained.",
+    "Meeting dates are not corrected for publication time; no causal inference is validated.",
+    "Reference returns use cached Excel values; formula correctness is not established."
+  ],
+  "reference": {
+    "source_events": 157,
+    "source_market_rows": 6543,
+    "expected_window_rows": 2355,
+    "anchor_counts": {
+      "same_day": 144,
+      "shifted_forward": 13
+    },
+    "candidate_duplicate_source_rows": 8
+  },
+  "evidence_note": "Aggregate summary extracted from the completed local original-data validation report. Raw source files and row-level output are not included."
+}

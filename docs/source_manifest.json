@@ -1,0 +1,41 @@
+{
+  "note": "Provenance of inspected local code; not proof of authorship. Original files remain unchanged.",
+  "sources": [
+    {
+      "source_relative_path": "step2 回报率匹配+显著性统计部分（包含中国+FOMC）/日期.py",
+      "sha256": "2aff9ab72cb727882b5a5dbe4a80886dbac9f41b1272569d2f2b2dad7499c411",
+      "role": "Trading-session anchor and date-window logic",
+      "treatment": "Reviewed; release uses documented refactors rather than copying the script verbatim"
+    },
+    {
+      "source_relative_path": "step2 回报率匹配+显著性统计部分（包含中国+FOMC）/回报率代码终版.py",
+      "sha256": "aceec86a53ad4f5d4bdda205a35b95dc874e3f72fd6fea8b3eebb7cb5cdc1a97",
+      "role": "Original Python return-matching workflow",
+      "treatment": "Reviewed; release uses documented refactors rather than copying the script verbatim"
+    },
+    {
+      "source_relative_path": "step2 回报率匹配+显著性统计部分（包含中国+FOMC）/显著性统计.py",
+      "sha256": "1fd533a151024291eb2d2953eb97b286ad85535031541ce31bb7867b0ec1125f",
+      "role": "Per-day mean and one-sample t-test approach",
+      "treatment": "Reviewed; release uses documented refactors rather than copying the script verbatim"
+    },
+    {
+      "source_relative_path": "step2 回报率匹配+显著性统计部分（包含中国+FOMC）/显著性统计_累计收益.py",
+      "sha256": "20d81a880fa310348747564948af33aa164d64b4bd69427c0df5a3ea49fd3b70",
+      "role": "Interval-summary approach, now requires complete windows",
+      "treatment": "Reviewed; release uses documented refactors rather than copying the script verbatim"
+    },
+    {
+      "source_relative_path": "step2 回报率匹配+显著性统计部分（包含中国+FOMC）/图像制作.py",
+      "sha256": "3de0d27ccb1845396fe4c0e3feb4cdfcd3e270b144962c228982bd1cb97888f3",
+      "role": "Return-series plotting, cumulative calculation revised",
+      "treatment": "Reviewed; release uses documented refactors rather than copying the script verbatim"
+    },
+    {
+      "source_relative_path": "step2 回报率匹配+显著性统计部分（包含中国+FOMC）/可视化图像.py",
+      "sha256": "b8716a303fe98c7b7ed5a4525210d70194e628e008e09f8c441876f645a9d1d5",
+      "role": "Inspected but not reused: hard-coded plotted values",
+      "treatment": "Reviewed; release uses documented refactors rather than copying the script verbatim"
+    }
+  ]
+}
