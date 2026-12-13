@@ -1,0 +1,26 @@
+[
+  {
+    "file": "data/source/会议总表.xlsx",
+    "sha256": "3f362bbe90b3e2ff784dff8559585b1bd74b63174313dcf50df873f277346494"
+  },
+  {
+    "file": "data/source/98-24数据.xlsx",
+    "sha256": "a7b34472e2405124375f654acba0f40650d6e9b857a9ae1d37bc4dd10eaad8c5"
+  },
+  {
+    "file": "data/source/会议日期匹配回报率python版.xlsx",
+    "sha256": "3fb9002523c323b577e864692df8a88cd373297dc347a154a4075f388b8eadec"
+  },
+  {
+    "file": "data/source/会议日期匹配回报率Overnight return.xlsx",
+    "sha256": "e6641581c8f044ca02213ea0d2ec1ae3ffc65d7dc310ea5a32b50e84322ed6b0"
+  },
+  {
+    "file": "data/source/会议日期匹配回报率Intraday return.xlsx",
+    "sha256": "334898c68265c70062a5e56d488f437c37e6871d06e7a83a0c303879d1b42ca9"
+  },
+  {
+    "file": "data/source/return mean汇总.xlsx",
+    "sha256": "38dacc9f15de30eac2e3f353c8c39786aa1eb05df75060b92a013d243fa76b63"
+  }
+]

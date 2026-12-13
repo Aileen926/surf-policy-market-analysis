@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "generated_utc": "2026-12-13T02:40:31.323387+00:00",
+  "mysql_version": "8.0.46",
+  "events": 157,
+  "market_rows": 6543,
+  "rows_per_date_mode": 2355,
+  "return_cells_compared": 7065,
+  "absolute_tolerance": 1e-10,
+  "legacy_cell_mismatches": 0,
+  "max_return_error": 5.014435047745458e-19,
+  "max_mean_error": 2.168404344971009e-19,
+  "max_wealth_error": 2.220446049250313e-16,
+  "checks": {
+    "row_count": true,
+    "unique_keys": true,
+    "complete_windows": true,
+    "independent_python": true,
+    "legacy_returns": true,
+    "legacy_means": true,
+    "legacy_cumulative": true
+  },
+  "date_overrides": [
+    {
+      "event_id": 5,
+      "source_date": "2012-11-15",
+      "legacy_date": "2012-11-08",
+      "reason": "Explicit legacy reproduction date; historical date not adjudicated"
+    }
+  ],
+  "excluded_reference_rows": [
+    {
+      "file": "会议日期匹配回报率python版.xlsx",
+      "row": 159,
+      "reason": "blank metadata / summary row; not an event"
+    }
+  ],
+  "anchor_counts": {
+    "legacy": {
+      "same_day": 144,
+      "shifted_forward": 13
+    },
+    "source": {
+      "same_day": 144,
+      "shifted_forward": 13
+    }
+  },
+  "public_export_note": "Aggregate saved validation evidence; event names omitted. Re-running requires locally supplied source workbooks."
+}

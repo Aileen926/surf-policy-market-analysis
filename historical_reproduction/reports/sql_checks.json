@@ -1,0 +1,16 @@
+{
+  "duplicate_market_dates": [],
+  "duplicate_event_offsets": [],
+  "window_counts": [
+    {
+      "date_mode": "legacy",
+      "rows_count": 2355,
+      "incomplete": "0"
+    },
+    {
+      "date_mode": "source",
+      "rows_count": 2355,
+      "incomplete": "0"
+    }
+  ]
+}

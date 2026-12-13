@@ -17,7 +17,35 @@ The author collected FOMC material in the team study; Chinese meeting records we
 collected by teammates. Team source data and unverified sector conclusions are not
 redistributed. See [project scope and attribution](docs/project_summary.md).
 
-## Start here — no MySQL account needed
+## Historical-data reproduction (December 2026)
+
+The Chinese-policy total, overnight and intraday return figures were reproduced
+using **MySQL 8.0.46**, followed by independent Python validation against the
+original Excel return tables. This is a historical-data run, separate from the
+synthetic demos below.
+
+- 157 source-event records; 6,543 daily index observations.
+- 2,355 window rows in each date version; **7,065 return values compared**.
+- **0 discrepancies** above an absolute return tolerance of `1e-10`.
+- Daily means and the legacy cumulative-wealth calculation also match.
+
+![Historical mean returns](historical_reproduction/figures/01_return_trends.png)
+
+![Historical cumulative wealth](historical_reproduction/figures/02_cumulative_wealth.png)
+
+[Reproduction code, method and saved results](historical_reproduction/README.md)
+ · [Validation evidence](historical_reproduction/reports/validation_report.json)
+ · [Original versus SQL comparison](historical_reproduction/figures/03_original_vs_sql.png)
+
+The reproduction explicitly uses the legacy event-date convention. One report
+is dated 2012-11-08 in the old return tables and 2012-11-15 in the event input;
+both versions were run and their differences retained. This does not adjudicate
+the correct historical publication date. Duplicate candidate source records remain.
+Returns are observed index returns, not model-adjusted abnormal returns or causal estimates.
+Source workbooks are not distributed; this historical workflow requires authorized local inputs.
+The no-data-required demos below remain available.
+
+## Synthetic demos — no MySQL account needed
 
 Requires Python 3.10+ with SQLite window functions; tested with Python 3.13.
 The resolved Python 3.13 test environment is recorded in `requirements-tested-py313.txt`.
@@ -41,11 +69,10 @@ The second runs Python matching, exploratory statistics and plotting on a separa
 `python_research/outputs/synthetic_demo/` and are ignored by Git.
 Optional t-tests are demonstrated only as unadjusted teaching diagnostics.
 
-![Synthetic Python workflow example](python_research/figures/synthetic_return_summary.png)
+[View the synthetic demo chart](python_research/figures/synthetic_return_summary.png).
+It uses invented returns and is not a historical research finding.
 
-**The chart above uses invented returns. It is not a historical research finding.**
-
-## Verified original-data result
+## Earlier SQL validation (November 2026)
 
 The saved original MySQL 8.0.46 run on November 16, 2026 contains:
 
@@ -67,6 +94,7 @@ correctness of all source observations.
 ## Repository map
 
 ```text
+historical_reproduction/     Historical three-return reproduction and aggregate evidence
 python_research/             Refactored matching, statistics and plotting
   scripts/                  CSV-based public interfaces
   figures/                  Explicitly synthetic preview
